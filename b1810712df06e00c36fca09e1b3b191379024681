@@ -1,0 +1,69 @@
+tests/unit/adapters/OpenSandboxAdapter.test.ts
+  2769420512fefecc 45,270-271
+src/adapters/OpenSandboxAdapter/index.ts
+  2769420512fefecc 4-5,14,84,229-234,238-239,244-245,247-248,338-354,356-385
+  90cee2b4a5b8f440 27,89
+tests/integration/sealosDevbox.test.ts
+  8a14582b723f1d99 23
+src/adapters/index.ts
+  2769420512fefecc 11-13,41,47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.9",
+  "base_commit_sha": "b1810712df06e00c36fca09e1b3b191379024681",
+  "prompts": {
+    "2444e040f125d4c1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bead8fec-43d9-4317-b746-ddab313a1ef8",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "Jon <ljp@sangfor.com.cn>",
+      "messages": [],
+      "total_additions": 1,
+      "total_deletions": 1,
+      "accepted_lines": 1,
+      "overriden_lines": 0
+    },
+    "2769420512fefecc": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "26abfe57-1b96-42b0-b6fb-28c160a34856",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "Jon <ljp@sangfor.com.cn>",
+      "messages": [],
+      "total_additions": 83,
+      "total_deletions": 19,
+      "accepted_lines": 71,
+      "overriden_lines": 1
+    },
+    "8a14582b723f1d99": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9409bde3-74c9-4d9f-b226-20172031c2d1",
+        "model": "claude-sonnet-4-5-20250929"
+      },
+      "human_author": "Jon <ljp@sangfor.com.cn>",
+      "messages": [],
+      "total_additions": 8,
+      "total_deletions": 7,
+      "accepted_lines": 3,
+      "overriden_lines": 0
+    },
+    "90cee2b4a5b8f440": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8b52d1a9-c999-4f93-a917-cd9dafc2a81e",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "Jon <ljp@sangfor.com.cn>",
+      "messages": [],
+      "total_additions": 38,
+      "total_deletions": 0,
+      "accepted_lines": 5,
+      "overriden_lines": 0
+    }
+  }
+}
