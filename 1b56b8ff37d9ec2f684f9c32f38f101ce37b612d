@@ -1,0 +1,27 @@
+src/adapters/OpenSandboxAdapter/index.ts
+  21d35e073374196c 6
+eslint.config.js
+  21d35e073374196c 15
+package.json
+  21d35e073374196c 51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.17",
+  "base_commit_sha": "1b56b8ff37d9ec2f684f9c32f38f101ce37b612d",
+  "prompts": {
+    "21d35e073374196c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "73c25bb6-defd-4dfe-a9c2-c8bb9d05e49f",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "Jon <ljp@sangfor.com.cn>",
+      "messages": [],
+      "total_additions": 4,
+      "total_deletions": 6,
+      "accepted_lines": 3,
+      "overriden_lines": 0
+    }
+  }
+}
