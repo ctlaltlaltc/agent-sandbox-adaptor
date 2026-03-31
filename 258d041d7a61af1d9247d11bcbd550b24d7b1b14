@@ -1,0 +1,34 @@
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.22",
+  "base_commit_sha": "258d041d7a61af1d9247d11bcbd550b24d7b1b14",
+  "prompts": {
+    "12394ab81a612905": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "29734c45-1fcc-496a-ab26-109fad4c86aa",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "Jon <ljp@sangfor.com.cn>",
+      "messages": [],
+      "total_additions": 1,
+      "total_deletions": 1,
+      "accepted_lines": 1,
+      "overriden_lines": 0
+    },
+    "576de38feb72e6ac": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c34a7dd8-436e-48a0-a765-64b04f5723af",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "Jon <ljp@sangfor.com.cn>",
+      "messages": [],
+      "total_additions": 3,
+      "total_deletions": 3,
+      "accepted_lines": 3,
+      "overriden_lines": 0
+    }
+  }
+}
