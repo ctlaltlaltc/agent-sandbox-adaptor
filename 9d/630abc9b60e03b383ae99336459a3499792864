@@ -1,0 +1,51 @@
+src/adapters/OpenSandboxAdapter/index.ts
+  2f3e0734de109a83 579,589-590
+  448b754e773969cd 37-45,626,631-633,707,712-714
+  3cd6e2e66955c996 281
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.3.2",
+  "base_commit_sha": "9d630abc9b60e03b383ae99336459a3499792864",
+  "prompts": {
+    "2f3e0734de109a83": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f35a9548-ffe8-4288-b75d-91c648d3020a",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "Jon",
+      "messages": [],
+      "total_additions": 3,
+      "total_deletions": 2,
+      "accepted_lines": 3,
+      "overriden_lines": 0
+    },
+    "3cd6e2e66955c996": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b1e96b7f-2ec5-4a5d-80d2-b65253e93429",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": null,
+      "messages": [],
+      "total_additions": 1,
+      "total_deletions": 1,
+      "accepted_lines": 1,
+      "overriden_lines": 0
+    },
+    "448b754e773969cd": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2f18f828-1ab2-4fd2-82d2-c42e97f45ef5",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "Jon",
+      "messages": [],
+      "total_additions": 17,
+      "total_deletions": 2,
+      "accepted_lines": 17,
+      "overriden_lines": 0
+    }
+  }
+}
